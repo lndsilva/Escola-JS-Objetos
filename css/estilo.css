@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cabecalho {
+    background-color: blueviolet;
+    text-align: end;
+    
+}
+
+.imgLogo {
+    display: block;
+    width: 5%;
+    height: 5%;
+}
+
+.menu_principal{
+    margin-top: 15px;
+}
+
+.menu_principal,
+a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 0;
+}
+
+.menu_principal,
+ul,
+li {
+    display: inline;
+}
+
+a:hover {
+    background-color: brown;
+    color: yellow;
+    border-radius: 5px;
+    padding: 5px 0;
+}

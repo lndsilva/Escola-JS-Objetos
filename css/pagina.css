@@ -1,0 +1,40 @@
+header {
+    position: relative;
+    background: #222;
+    padding: 20px;
+}
+
+/* MENU À ESQUERDA */
+nav {
+    display: inline-block;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* LOGO À DIREITA */
+.logo {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    margin: 0;
+}
+
+.logo img {
+    height: 40px;
+}
